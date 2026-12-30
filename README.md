@@ -98,7 +98,7 @@ A lightweight, flexible internationalization (i18n) library for Go applications.
 
 - **Go 1.27.5+** (`go.mod` declares `go 1.27.5`)
 - `github.com/gofiber/fiber/v3` v3.5.0+ — only for the `fiberadapter` subpackage
-- `go.yaml.in/yaml/v3` — only for the `yamlloader` subpackage
+- `go.yaml.in/yaml/v4` — only for the `yamlloader` subpackage
 - the `httpadapter` subpackage and the root package need nothing but the standard library
 
 This v4 module line targets Fiber v3, and only the `fiberadapter` subpackage
@@ -119,7 +119,7 @@ binary links only what it actually uses:
 # net/http middleware and *http.Request helpers — standard library only
 go get github.com/soulteary/i18n-kit/v4/httpadapter
 
-# YAML translation files — links go.yaml.in/yaml/v3
+# YAML translation files — links go.yaml.in/yaml/v4
 go get github.com/soulteary/i18n-kit/v4/yamlloader
 
 # Fiber v3 middleware — links Fiber, and with it fasthttp
@@ -301,7 +301,7 @@ bundle.AddTranslations(i18n.LangFR, map[string]string{
 bundle.LoadJSONFile(i18n.LangEN, "locales/en.json")
 bundle.LoadJSON(i18n.LangEN, data)   // from bytes: an embed.FS, a response body
 
-// YAML — links go.yaml.in/yaml/v3, so it lives in the yamlloader subpackage
+// YAML — links go.yaml.in/yaml/v4, so it lives in the yamlloader subpackage
 yamlloader.LoadFile(bundle, i18n.LangZH, "locales/zh.yaml")
 yamlloader.Load(bundle, i18n.LangZH, data)
 

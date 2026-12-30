@@ -4,6 +4,12 @@ Notable changes are documented below. Earlier releases are available in the repo
 
 ## [Unreleased]
 
+### Changed
+
+- Migrate the optional `yamlloader` package to `go.yaml.in/yaml/v4` v4.0.0.
+  Invalid input can produce different parser messages and line numbers.
+  The public loader API and the `failed to parse YAML` error prefix are unchanged.
+
 ## [4.0.9] - 2026-12-05
 
 ### Changed

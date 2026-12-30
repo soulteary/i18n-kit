@@ -90,7 +90,7 @@
 
 - **Go 1.27.5+**（`go.mod` 声明 `go 1.27.5`）
 - `github.com/gofiber/fiber/v3` v3.5.0+ —— 只有 `fiberadapter` 子包需要
-- `go.yaml.in/yaml/v3` —— 只有 `yamlloader` 子包需要
+- `go.yaml.in/yaml/v4` —— 只有 `yamlloader` 子包需要
 - `httpadapter` 子包与根包只需要标准库
 
 v4 模块线面向 Fiber v3，且只有 `fiberadapter` 子包会链接它。
@@ -109,7 +109,7 @@ go get github.com/soulteary/i18n-kit/v4
 # net/http 中间件与 *http.Request helper —— 只用标准库
 go get github.com/soulteary/i18n-kit/v4/httpadapter
 
-# YAML 翻译文件 —— 会链接 go.yaml.in/yaml/v3
+# YAML 翻译文件 —— 会链接 go.yaml.in/yaml/v4
 go get github.com/soulteary/i18n-kit/v4/yamlloader
 
 # Fiber v3 中间件 —— 会链接 Fiber，连带 fasthttp
@@ -289,7 +289,7 @@ bundle.AddTranslations(i18n.LangFR, map[string]string{
 bundle.LoadJSONFile(i18n.LangEN, "locales/en.json")
 bundle.LoadJSON(i18n.LangEN, data)   // 从字节加载：embed.FS、HTTP 响应体等
 
-// YAML —— 会链接 go.yaml.in/yaml/v3，因此放在 yamlloader 子包里
+// YAML —— 会链接 go.yaml.in/yaml/v4，因此放在 yamlloader 子包里
 yamlloader.LoadFile(bundle, i18n.LangZH, "locales/zh.yaml")
 yamlloader.Load(bundle, i18n.LangZH, data)
 
