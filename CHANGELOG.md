@@ -4,8 +4,11 @@ Notable changes are documented below. Earlier releases are available in the repo
 
 ## [Unreleased]
 
+## [4.0.12] - 2026-12-30
+
 ### Changed
 
+- Refresh the Fiber adapter dependencies and Go CI tools.
 - Migrate the optional `yamlloader` package to `go.yaml.in/yaml/v4` v4.0.0.
   Invalid input can produce different parser messages and line numbers.
   The public loader API and the `failed to parse YAML` error prefix are unchanged.
